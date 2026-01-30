@@ -1,0 +1,19 @@
+npm => node package module
+
+module => node js core me jo installed aata hai use module kahte hai 
+
+package => npm se jo download karta hai wo package kahalta hai 
+           for eg... npm i express
+
+## jo bhi version ka npm install karna hai chahte hai bo  
+   for eg..... npm i express @3.0.0           
+       
+dependencies => jo bhi npm install kreta hai bo version bata hai 
+
+node_module => jo bhi npm install karte hai uska file create ho jata hai tb use hme access kr r
+pate hai 
+
+
+package.json=> package .json ke ander hi dependencies hoti hai 
+
+devdependencies => jab tak hm development karete hai tb tak eska use hota hai jb ese hme deploy kr dete hai tb use nhi hota hai
